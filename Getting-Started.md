@@ -21,12 +21,10 @@ Apriltag USB Camera - Webcam 1``
 **For Sensor Devices:** When you create a sensor object, it will take the `configName` as a condition in the constructor. This also needs to be exactly what the name is in the configuration, as this is how you will attach your code to your hardware object.
 
 
-**For Articulators:** The motor object is passed to the constructor. This means that when you wish to create an articulator, you must first create your motor object just like you would in traditional robot code- for example, to create an elevator motor, you would run this before constructing your linearArticulator object:
-
+**For Articulators:** The motor object is passed to the constructor. This means that when you wish to create an articulator, you must first create your motor object just like you would in traditional robot code- for example, to create an elevator motor, you would run this before constructing your linearArticulator object:  
  `elevatorMotor = new Motor(Map, "elevatorMotor");`
 
-After the motor object is created, it is passed to the articulator class in the constructor. Your constructor for a linear actuation should look something like this by the time you're done:
-
+After the motor object is created, it is passed to the articulator class in the constructor. Your constructor for a linear actuation should look something like this by the time you're done:  
 `Elevator = new LinearActuator(
                 elevatorMotor,
                 EncoderClicksPerInch,
