@@ -4,7 +4,7 @@
 ## Configuration guidelines
 Certain subsystems will expect your hardware devices to be named in a particular way. This is true for the Drivetrain, as well as any huskylens or USB cameras. the required names are all listed below. Any hardware device that is not listed below can have different configuration names. Make sure to set the configuration name to EXACTLY how it is listed below.
 
- **Drivetrain:**
+ **Drivetrain:**  
  ``Front Left Drive - leftFront |  
  Front Right Drive - rightFront |
  Back Left Drive - leftBack  |
@@ -13,7 +13,7 @@ Certain subsystems will expect your hardware devices to be named in a particular
 
 Additionally, Strafe deadwheel should be plugged into RightBack, and Forward deadwheel should be plugged into LeftFront.
 
-**Huskylens/Cameras:**
+**Huskylens/Cameras:**  
 ``AprilTag HuskyLens - ATHuskyLens |  
 Color HuskyLens - COLORHuskyLens |
 Apriltag USB Camera - Webcam 1``
@@ -49,9 +49,9 @@ All articulators and auto-drive controllers use PID in this base code. This mean
 
 **The next step is to tune all of the PID controllers. This will need to be done empirically for each articulator, as well as the Autonomous drive PID.**
 
-To tune. start with a low P value (0.01).
-Multiply by 10 until the module starts oscillating around the set point
-Scale back by searching for the value (for example, if it starts oscillating at a P of 10, then try (10 -> 5 -> 7.5 -> etc)) until the module doesn't oscillate around the setpoint.
+To tune, start with a low P value (0.01).  
+Multiply by 10 until the module starts oscillating around the set point.  
+Scale back by searching for the value (for example, if it starts oscillating at a P of 10, then try (10 -> 5 -> 7.5 -> etc)) until the module doesn't oscillate around the setpoint.  
 **Disregard I and D unless you know what you're doing.**
 
 
